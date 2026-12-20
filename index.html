@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI TB Monitoring System</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f6fa;
+    color: #263746;
+}
+
+header {
+    background: #075b75;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    font-size: 23px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(120deg, #087b96, #07516d);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+button {
+    background: #08a58d;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #07816f;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #075b75;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.card h3 {
+    color: #087b96;
+    margin-bottom: 12px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.login {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 400px;
+    margin: auto;
+    box-shadow: 0 3px 15px #00000015;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.dashboard {
+    display: none;
+    background: #eaf4f7;
+    padding: 35px 20px;
+}
+
+.status {
+    font-size: 20px;
+    color: #07816f;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+}
+
+th {
+    background: #075b75;
+    color: white;
+}
+
+footer {
+    background: #07516d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>🫁 AI TB Monitor</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#login">Login</a>
+    </nav>
+</header>
+
+<!-- HOME PAGE -->
+<div class="hero" id="home">
+    <h1>AI-Based Tuberculosis Monitoring System</h1>
+    <p>
+        Smart monitoring for TB patients.<br>
+        Medicine reminders, health tracking and doctor support.
+    </p>
+    <button onclick="document.getElementById('login').scrollIntoView()">
+        Get Started
+    </button>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="container">
+        <h2>About Our Project</h2>
+        <p>
+            The AI-Based TB Monitoring System is designed to help
+            patients follow their medicine schedules and record
+            their health information. It provides a simple platform
+            for patients, doctors and family members to stay informed.
+        </p>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+    <div class="container">
+        <h2>Our Features</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>💊 Medicine Reminder</h3>
+                <p>Reminds patients about their scheduled medicines.</p>
+            </div>
+
+            <div class="card">
+                <h3>📊 Health Monitoring</h3>
+                <p>Records patient health information for review.</p>
+            </div>
+
+            <div class="card">
+                <h3>👨‍⚕️ Doctor Dashboard</h3>
+                <p>Allows doctors to review sample patient records.</p>
+            </div>
+
+            <div class="card">
+                <h3>🔔 Notifications</h3>
+                <p>Demonstrates reminders for patients and family.</p>
+            </div>
+
+            <div class="card">
+                <h3>📅 Dose Tracking</h3>
+                <p>Records whether a scheduled dose is taken or pending.</p>
+            </div>
+
+            <div class="card">
+                <h3>🤖 AI Support</h3>
+                <p>Provides a demonstration interface for future AI integration.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- LOGIN -->
+<section id="login">
+    <h2>Login Portal</h2>
+
+    <div class="login">
+        <h3>Welcome!</h3>
+
+        <input type="text" id="username"
+               placeholder="Enter your name">
+
+        <select id="role">
+            <option value="patient">Patient</option>
+            <option value="doctor">Doctor</option>
+            <option value="family">Family Member</option>
+        </select>
+
+        <button onclick="login()">Login</button>
+
+        <p id="error" style="color:red;margin-top:10px"></p>
+        <p style="font-size:12px;margin-top:12px">
+            Demo login – no password required.
+        </p>
+    </div>
+</section>
+
+<!-- PATIENT DASHBOARD -->
+<section class="dashboard" id="patientDashboard">
+    <div class="container">
+        <h2>Patient Dashboard</h2>
+
+        <h3 id="patientName"></h3>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Medicine Schedule</h3>
+                <p>Morning – 8:00 AM</p>
+                <p>Evening – 8:00 PM</p>
+            </div>
+
+            <div class="card">
+                <h3>Dose Status</h3>
+                <p class="status" id="doseStatus">Pending</p>
+                <button onclick="markDose()">
+                    Mark as Taken
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Health Record</h3>
+                <p>Record your daily health details.</p>
+                <input type="number" id="temperature"
+                       placeholder="Temperature (°C)">
+                <button onclick="saveHealth()">Save Record</button>
+                <p id="healthMessage"></p>
+            </div>
+        </div>
+
+        <button onclick="logout()">Logout</button>
+    </div>
+</section>
+
+<!-- DOCTOR DASHBOARD -->
+<section class="dashboard" id="doctorDashboard">
+    <div class="container">
+        <h2>Doctor Dashboard</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Patient Details</h3>
+                <p>Sample Patient: Patient 001</p>
+                <p>Status: Monitoring</p>
+            </div>
+
+            <div class="card">
+                <h3>Medicine Tracking</h3>
+                <p id="doctorDose">Dose status: Pending</p>
+            </div>
+
+            <div class="card">
+                <h3>Health Records</h3>
+                <p id="doctorHealth">No records submitted.</p>
+            </div>
+        </div>
+
+        <button onclick="logout()">Logout</button>
+    </div>
+</section>
+
+<!-- FAMILY DASHBOARD -->
+<section class="dashboard" id="familyDashboard">
+    <div class="container">
+        <h2>Family Dashboard</h2>
+        <div class="card">
+            <h3>Medicine Updates</h3>
+            <p id="familyDose">Dose status: Pending</p>
+            <h3>Health Updates</h3>
+            <p id="familyHealth">No health records available.</p>
+        </div>
+        <button onclick="logout()">Logout</button>
+    </div>
+</section>
+
+<footer>
+    <p>AI-Based TB Monitoring System</p>
+    <p>Department of Computer Science Engineering</p>
+    <p>Educational Project Demonstration</p>
+</footer>
+
+<script>
+let currentUser = "";
+
+function login() {
+    let name = document.getElementById("username").value.trim();
+    let role = document.getElementById("role").value;
+
+    if (name === "") {
+        document.getElementById("error").innerText =
+            "Please enter your name.";
+        return;
+    }
+
+    currentUser = name;
+
+    document.querySelector(".hero").style.display = "none";
+    document.getElementById("about").style.display = "none";
+    document.getElementById("features").style.display = "none";
+    document.getElementById("login").style.display = "none";
+
+    if (role === "patient") {
+        document.getElementById("patientDashboard").style.display = "block";
+        document.getElementById("patientName").innerText =
+            "Welcome, " + name;
+    }
+
+    if (role === "doctor") {
+        document.getElementById("doctorDashboard").style.display = "block";
+    }
+
+    if (role === "family") {
+        document.getElementById("familyDashboard").style.display = "block";
+    }
+}
+
+function markDose() {
+    document.getElementById("doseStatus").innerText = "Taken ✓";
+    document.getElementById("doctorDose").innerText =
+        "Dose status: Taken";
+    document.getElementById("familyDose").innerText =
+        "Dose status: Taken ✓";
+    alert("Demo: Dose marked as taken.");
+}
+
+function saveHealth() {
+    let temp = document.getElementById("temperature").value;
+
+    if (temp === "" || Number(temp) < 25 || Number(temp) > 45) {
+        document.getElementById("healthMessage").innerText =
+            "Enter a valid temperature.";
+        return;
+    }
+
+    let message = "Recorded temperature: " + temp + " °C";
+
+    document.getElementById("healthMessage").innerText =
+        "Record saved successfully!";
+
+    document.getElementById("doctorHealth").innerText = message;
+    document.getElementById("familyHealth").innerText = message;
+}
+
+function logout() {
+    document.querySelector(".hero").style.display = "block";
+    document.getElementById("about").style.display = "block";
+    document.getElementById("features").style.display = "block";
+    document.getElementById("login").style.display = "block";
+
+    document.getElementById("patientDashboard").style.display = "none";
+    document.getElementById("doctorDashboard").style.display = "none";
+    document.getElementById("familyDashboard").style.display = "none";
+
+    document.getElementById("username").value = "";
+    document.getElementById("error").innerText = "";
+}
+</script>
+
+</body>
+</html>
